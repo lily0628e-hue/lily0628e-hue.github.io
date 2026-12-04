@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="웹디자인 및 퍼블리싱 프로젝트 포트폴리오">
+<title>Web Portfolio — Project Index</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f6f2; color: #22221f; font-family: Arial, 'Malgun Gothic', sans-serif; -webkit-font-smoothing: antialiased; }
+.wrap { width: min(1080px, 88%); margin: auto; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 30px 0; border-bottom: 1px solid #d5d3cc; font-size: 11px; letter-spacing: .16em; }
+.hero { padding: 76px 0 52px; }
+.eyebrow { font-size: 11px; letter-spacing: .2em; color: #69685f; }
+h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(60px, 10vw, 138px); line-height: .92; letter-spacing: -.065em; margin: 22px 0 28px; }
+h1 em { font-weight: 400; }
+.hero p:last-child { font-size: 14px; color: #69685f; line-height: 1.8; }
+.list-heading { display: flex; justify-content: space-between; border-bottom: 1px solid #22221f; padding: 0 0 14px; font-size: 11px; letter-spacing: .15em; }
+.project { display: grid; grid-template-columns: 52px minmax(0,1fr) 250px 42px; align-items: center; gap: 20px; padding: 24px 0; border-bottom: 1px solid #d5d3cc; color: inherit; text-decoration: none; transition: background .3s, padding .3s; }
+.project:hover, .project:focus-visible { background: #eceae3; padding-left: 14px; padding-right: 14px; }
+.num { color: #69685f; font-size: 12px; font-variant-numeric: tabular-nums; }
+.name { font-size: clamp(22px, 3.2vw, 36px); font-weight: 400; letter-spacing: -.035em; }
+.type { color: #69685f; font-size: 12px; line-height: 1.6; }
+.arrow { justify-self: end; font-size: 25px; transition: transform .3s; }
+.project:hover .arrow, .project:focus-visible .arrow { transform: translate(3px,-3px); }
+.project:focus-visible { outline: 2px solid #555; outline-offset: 3px; }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 32px 0 48px; font-size: 11px; color: #69685f; letter-spacing: .08em; }
+@media(max-width: 650px) { header { padding: 24px 0; font-size: 10px; } .hero { padding: 56px 0 36px; } .project { grid-template-columns: 30px minmax(0,1fr) 28px; gap: 5px 12px; padding: 20px 0; } .num { grid-row: 1 / 3; align-self: start; padding-top: 6px; } .name { grid-column: 2; } .type { grid-column: 2; grid-row: 2; } .arrow { grid-column: 3; grid-row: 1 / 3; } .project:hover,.project:focus-visible { padding-left: 6px; padding-right: 6px; } footer { font-size: 10px; } }
+@media(prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span>WEB DESIGN &amp; PUBLISHING</span><span>PORTFOLIO / 2026</span></header>
+<main>
+<section class="hero"><p class="eyebrow">INDEPENDENT &amp; TEAM PROJECTS</p><h1>Project<br><em>Index.</em></h1><p>웹디자인과 퍼블리싱 작업을 모았습니다.<br>각 프로젝트를 선택하면 실제 구현된 웹사이트로 이동합니다.</p></section>
+<section aria-label="프로젝트 목록">
+<div class="list-heading"><span>PROJECTS</span><span>01 — 07</span></div>
+<a class="project" href="https://lily0628e-hue.github.io/miae/" target="_blank" rel="noopener noreferrer" aria-label="SHEISMIAE 프로젝트 (새 탭)"><span class="num">01</span><span class="name">SHEISMIAE</span><span class="type">패션 컬렉션 랜딩페이지</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/Bose/" target="_blank" rel="noopener noreferrer" aria-label="BOSE Korea 프로젝트 (새 탭)"><span class="num">02</span><span class="name">BOSE Korea</span><span class="type">브랜드 웹사이트 리뉴얼</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/Dipyque/" target="_blank" rel="noopener noreferrer" aria-label="Diptyque 프로젝트 (새 탭)"><span class="num">03</span><span class="name">Diptyque</span><span class="type">팀 프로젝트 · 브랜드 리뉴얼</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/animal-free/" target="_blank" rel="noopener noreferrer" aria-label="동물자유연대 프로젝트 (새 탭)"><span class="num">04</span><span class="name">동물자유연대</span><span class="type">팀 프로젝트 · 반응형 리뉴얼</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/elandeats-renewal/" target="_blank" rel="noopener noreferrer" aria-label="E-Land Eats 프로젝트 (새 탭)"><span class="num">05</span><span class="name">E-Land Eats</span><span class="type">팀 프로젝트 · 메인페이지</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/studio-DADO/" target="_blank" rel="noopener noreferrer" aria-label="Studio DADO 프로젝트 (새 탭)"><span class="num">06</span><span class="name">Studio DADO</span><span class="type">클론코딩 · PC 웹사이트</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="project" href="https://lily0628e-hue.github.io/Purito/" target="_blank" rel="noopener noreferrer" aria-label="Purito 프로젝트 (새 탭)"><span class="num">07</span><span class="name">Purito</span><span class="type">클론코딩 · 반응형 웹사이트</span><span class="arrow" aria-hidden="true">↗</span></a>
+</section>
+</main>
+<footer><span>© 2026 WEB PORTFOLIO</span><span>PERSONAL / EDUCATIONAL PROJECTS</span></footer>
+</div>
+</body>
+</html>
